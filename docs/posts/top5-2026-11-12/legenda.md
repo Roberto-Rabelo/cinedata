@@ -1,5 +1,9 @@
 # Top 5 da semana · 12 a 18/11/2026
 
+> **Não publicado no feed (descartado em 03/12).** A comparação do slide 2 está errada: os 250.300 de A Cantiga
+> (2023) são do dia de estreia, o feriado de 15/11/2023, não da semana inteira (a 1ª semana cheia teve 742.276). A
+> matéria foi corrigida; o post não deve ser reaproveitado sem refazer o slide 2.
+
 Carrossel de 6 slides 1080×1350, nesta ordem. Mesmo modelo dos Top 5 anteriores. A história da semana está no slide 2:
 Jogos Vorazes: Amanhecer na Colheita fez 144 mil ingressos num único dia de pré-estreia (quarta, 18/11) e já entrou
 em 2º. Publicar depois do Top 5 de 05 a 11/11.
