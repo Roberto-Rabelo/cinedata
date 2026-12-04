@@ -6,7 +6,7 @@ Status: **pronto** (arquivos gerados e conferidos) · **publicado** (no ar, com 
 
 | Criado | Formato | Assunto | Pasta | Peças | Matéria | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-03 | Top 5 | semana de 19 a 25/11/2026 (Jogos Vorazes estreia com 1,2 mi, 61% da semana; a saga no Brasil; Eu Sou o Rocky em 2º) | [top5-2026-11-19](../posts/top5-2026-11-19/legenda.md) | carrossel 6 | `/materias/top-5-semana-2026-11-19` | pronto (publicar 04/12) |
+| 2026-12-03 | Top 5 | semana de 19 a 25/11/2026 (Jogos Vorazes estreia com 1,2 mi, 61% da semana; a saga no Brasil; Eu Sou o Rocky em 2º) | [top5-2026-11-19](../posts/top5-2026-11-19/legenda.md) | carrossel 6 | `/materias/top-5-semana-2026-11-19` | publicado (2026-12-04) |
 | 2026-11-24 | Notícia | Robert Pattinson é o novo 007: a carreira no Brasil, Batman × os 007 de Craig e a sátira do currículo com Anne Hathaway (1 em 8 ingressos de 2026) | [noticia-pattinson-007](../posts/noticia-pattinson-007/legenda.md) | carrossel 6 | `/materias/robert-pattinson-novo-007-numeros-no-brasil` | publicado (2026-11-25) |
 | 2026-11-24 | Top 5 | semana de 12 a 18/11/2026 (Os Farofeiros 3 segue em 1º; Jogos Vorazes faz 144 mil num dia de pré-estreia) | [top5-2026-11-12](../posts/top5-2026-11-12/legenda.md) | carrossel 6 | `/materias/top-5-semana-2026-11-12` | descartado no feed (passou da hora em 03/12); a matéria fica no site |
 | 2026-11-23 | Top 5 | semana de 05 a 11/11/2026 (Os Farofeiros 3 estreia em 1º; a régua da franquia prometida na Notícia de 05/11) | [top5-2026-11-05](../posts/top5-2026-11-05/legenda.md) | carrossel 6 | `/materias/top-5-semana-2026-11-05` | descartado no feed (passou da hora em 03/12); a matéria fica no site |
